@@ -1,0 +1,37 @@
+#include <windows.h>
+#include "resource.h"
+
+IDI_APP_ON ICON "../assets/icon_on.ico"
+IDI_APP_OFF ICON "../assets/icon_off.ico"
+1 RT_MANIFEST "app.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "StayAwake\0"
+            VALUE "FileDescription", "StayAwake\0"
+            VALUE "FileVersion", "1.0.0.0\0"
+            VALUE "InternalName", "StayAwake\0"
+            VALUE "LegalCopyright", "MIT License\0"
+            VALUE "LegalTrademarks", "MIT License\0"
+            VALUE "Comments", "MIT License. Free for everyone, including commercial and corporate use, at no cost.\0"
+            VALUE "OriginalFilename", "StayAwake.exe\0"
+            VALUE "ProductName", "StayAwake\0"
+            VALUE "ProductVersion", "1.0.0.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
